@@ -24,26 +24,6 @@ This is a fun, beginner-friendly ML project built on the classic Titanic dataset
 
 ---
 
-## 🎯 Why this project?
-
-If you’re:  
-- learning ML and want a solid project for your portfolio 💼  
-- prepping for interviews 👨‍💻  
-- looking to mess with real-world data 📊  
-- or just wanna see if Jack had a statistical chance of survival...
-
-Then this is for you.
-
----
-
-## 🚀 How to run
-
-1. Clone this repo  
-2. Fire up Jupyter Notebook  
-3. Run `Main.ipynb` step-by-step  
-4. Flex your model's predictions like a boss 💪
-
----
 
 ## ⚰️ Jack didn’t make it, but maybe you will?
 
